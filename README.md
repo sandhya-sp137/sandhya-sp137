@@ -42,4 +42,4 @@ Data Science Intern – Yess Infotech
 
 - **LinkedIn:** https://www.linkedin.com/in/sandhya-potadar137/
 - **GitHub:** https://github.com/sandhya-sp137
-- **Email:** sushmapotadar123@gmail.com
+- **Email:** sandhyapotadar137@gmail.com
